@@ -17,7 +17,7 @@ const properties = [
     title: "Luxury Apartment in Maadi",
     location: "Maadi, Cairo",
     type: "Apartment",
-    price: "$320,000",
+     price: "$10,000",
     status: "For Sale",
     statusType: "sale",
   },
