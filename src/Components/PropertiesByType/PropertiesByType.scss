@@ -1,0 +1,184 @@
+
+.properties-by-type {
+  width: 100%;
+  height: 260px;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border, #e5edf5);
+  border-radius: 9px;
+  box-shadow: var(--shadow, 0 3px 12px rgba(15, 62, 110, 0.05));
+  box-sizing: border-box;
+  overflow: hidden;
+
+  body.dark & {
+    background: var(--surface, #0f1d31);
+    border-color: var(--border, #263548);
+    box-shadow: var(--shadow, 0 3px 12px rgba(0, 0, 0, 0.18));
+  }
+}
+
+.properties-by-type-header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border, #e5edf5);
+
+  h3 {
+    margin: 0;
+    color: var(--text, #103f78);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  body.dark & {
+    border-bottom-color: var(--border, #263548);
+
+    h3 {
+      color: var(--text, #ffffff);
+    }
+  }
+}
+
+.properties-by-type-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent, #0c3e78);
+  flex-shrink: 0;
+
+  svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  body.dark & {
+    color: var(--accent-light, #8ec5f2);
+  }
+}
+
+.properties-by-type-content {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 0px 32px;
+  margin-top: 40px;
+}
+
+.properties-by-type-chart {
+  flex-shrink: 0;
+}
+
+.properties-by-type-donut {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #0876d5 0deg 150deg,
+    #13aa8d 150deg 270deg,
+    #7c42dc 270deg 360deg
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: var(--surface, #ffffff);
+  }
+
+  body.dark &::before {
+    background: var(--surface, #0f1d31);
+  }
+}
+
+.properties-by-type-donut-center {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  strong {
+    color: var(--text, #0c3e78);
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  span {
+    color: var(--text-muted, #6d91b4);
+    font-size: 13px;
+    margin-top: 2px;
+  }
+
+  body.dark & {
+    strong {
+      color: var(--text, #ffffff);
+    }
+
+    span {
+      color: var(--text-muted, #8ca4bd);
+    }
+  }
+}
+
+.properties-by-type-legend {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.properties-by-type-legend-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  strong {
+    color: var(--text, #0c3e78);
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  body.dark & strong {
+    color: var(--text, #ffffff);
+  }
+}
+
+.properties-by-type-legend-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted, #6d91b4);
+  font-size: 15px;
+
+  body.dark & {
+    color: var(--text-muted, #8ca4bd);
+  }
+}
+
+.properties-by-type-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  flex-shrink: 0;
+
+  &.villa {
+    background: #0876d5;
+  }
+
+  &.apartment {
+    background: #13aa8d;
+  }
+
+  &.house {
+    background: #7c42dc;
+  }
+}
