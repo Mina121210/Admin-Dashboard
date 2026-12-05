@@ -59,7 +59,7 @@ return (
             {/* User */}
             <div className="user-profile">
                 <div className="user-avatar">
-                    <img src="images/1779020955271.png" alt="#" />
+                    <img src="public/images/1779020955271.png" alt="#" />
                 </div>
 
                 <div className="user-info">
