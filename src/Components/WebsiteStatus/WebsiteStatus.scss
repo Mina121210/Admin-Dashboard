@@ -67,12 +67,7 @@
   border-radius: 8px;
   overflow: hidden;
   position: relative;
- background-image: url("../../src/assets/1791579255797.jpg");
- background-size: cover;
- background-position: center;
- background-repeat: no-repeat;
-
-  opacity: 0.9;
+ background: #dce8f5;
   cursor: pointer;
   text-align: left;
   font-family: inherit;
@@ -84,7 +79,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: white;
+  color: #17324d;
   font-size: 6px;
    font-weight: bold;
 
@@ -105,7 +100,7 @@
 
 .preview-content {
   padding: 22px 14px;
-  color: white;
+  color: #17324d;
 
   h3 {
     font-size: 19px;
@@ -133,5 +128,16 @@
 @media (max-width: 900px) {
   .website-preview {
     height: 180px;
+  }
+}
+
+body.dark {
+  .website-preview {
+    background: #1b3048;
+  }
+
+  .preview-nav,
+  .preview-content {
+    color: #ffffff;
   }
 }
