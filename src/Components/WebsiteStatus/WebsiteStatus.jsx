@@ -1,5 +1,4 @@
 
-
 import "./WebsiteStatus.scss";
 
 function WebsiteStatus(props) {
