@@ -27,7 +27,7 @@ function WebsiteStatus(props) {
               <span>⌂</span> DreamHome
             </strong>
 
-            <div class="items">
+            <div className="items">
               <span>Home</span>
               <span>Properties</span>
               <span>About Us</span>
