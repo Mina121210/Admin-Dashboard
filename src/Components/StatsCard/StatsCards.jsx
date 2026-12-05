@@ -26,7 +26,7 @@ const cards = [
   {
     title: "Website Pages",
     value: "5",
-    change: "All pages are active",
+    change: "All pages",
     type: "pages",
     icon: "▤",
   },
