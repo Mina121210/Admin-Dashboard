@@ -16,7 +16,7 @@ const properties = [
     image: "images/1791469353643.jpg",
     title: "Luxury Apartment in Maadi",
     location: "Maadi, Cairo",
-    type: "Apartment",
+    type: "Apt",
     price: "$1,000",
     status: "For Rent",
     statusType: "sale",
