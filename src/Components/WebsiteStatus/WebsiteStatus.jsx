@@ -1,4 +1,5 @@
 
+
 import "./WebsiteStatus.scss";
 
 function WebsiteStatus(props) {
@@ -26,7 +27,7 @@ function WebsiteStatus(props) {
               <span>⌂</span> DreamHome
             </strong>
 
-            <div className="items">
+            <div class="items">
               <span>Home</span>
               <span>Properties</span>
               <span>About Us</span>
